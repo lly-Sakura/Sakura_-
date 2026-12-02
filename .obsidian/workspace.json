@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "数据结构/线性结构_栈_顺序栈.md",
+                "file": "数据结构/线性表_栈_链式存储.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "线性结构_栈_顺序栈"
+              "title": "线性表_栈_链式存储"
             }
           }
         ]
@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 282.4930610656738,
-    "collapsed": true
+    "width": 282.4930610656738
   },
   "right": {
     "id": "7cef9071cee9c446",
@@ -201,9 +200,11 @@
   },
   "active": "3c0843cafa8291e5",
   "lastOpenFiles": [
+    "数据结构/assets/Pasted image 20261202214957.png",
+    "数据结构/线性结构_栈_顺序栈.md",
+    "数据结构/线性表_栈_链式存储.md",
     "数据结构/assets/Pasted image 20261202214520.png",
     "数据结构/assets/Pasted image 20261202211135.png",
-    "数据结构/线性结构_栈_顺序栈.md",
     "数据结构/assets/Pasted image 20261202214355.png",
     "数据结构/assets/Pasted image 20261202214258.png",
     "数据结构/assets/Pasted image 20261202214243.png",

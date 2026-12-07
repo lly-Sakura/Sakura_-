@@ -98,7 +98,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 282.4930610656738
+    "width": 282.4930610656738,
+    "collapsed": true
   },
   "right": {
     "id": "7cef9071cee9c446",
@@ -213,7 +214,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f985d87aa6f4f8c9",
+  "active": "7726155120498031",
   "lastOpenFiles": [
     "数据结构/线性表/线性表_串_链式存储.md",
     "数据结构/线性表/assets/Pasted image 20261207171254.png",

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "数据结构/线性表/线性表_串的KMP算法.md",
+                "file": "数据结构/线性表/线性表_串的模式匹配.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "线性表_串的KMP算法"
+              "title": "线性表_串的模式匹配"
             }
           }
         ]
@@ -201,8 +201,8 @@
   },
   "active": "f985d87aa6f4f8c9",
   "lastOpenFiles": [
-    "数据结构/线性表/线性表_串的模式匹配.md",
     "数据结构/线性表/线性表_串的KMP算法.md",
+    "数据结构/线性表/线性表_串的模式匹配.md",
     "数据结构/线性表/assets/Pasted image 20261209202616.png",
     "数据结构/线性表/线性结构_线性表_单链表.md",
     "数据结构/线性表/线性表_串_链式存储.md",

@@ -87,3 +87,93 @@ int Index_KMP(char* s, char* p, int pos, int next[]) {
 	}
 }//Index_KMP
 ```
+
+完整代码演示：
+头文件：KMP_next.h
+```
+#ifndef _KMP_NEXT_H_
+#define _KMP_NEXT_H_
+#include<stdio.h>
+#include<stdlib.h>
+#include<string.h>
+#include<malloc.h>
+#include<iostream>
+#define MAXSIZE 100
+using namespace std;
+
+typedef struct {
+	char data[MAXSIZE]; 
+	int length; //字符串长度
+}SqString;
+int kmpIndx(SqString t, SqString s);
+void GetNext(SqString t, int next[]);
+int Index_KMP(char* s, char* p, int pos, int next[]);
+void Get_next(char* p, char next[]);
+
+#endif // !_KMP_NEXT_H_
+```
+
+KMP_next.cpp
+```
+//next数组存储next[j]
+void GetNext(SqString t, int next[]) {
+	int j = 0, k = -1;
+	next[0] = -1;
+	while (j < t.length - 1) {
+		if (k == -1 || t.data[j] == t.data[k]) {
+			j++;
+			k++;
+			next[j] = k;
+		}
+		else
+		{
+			k = next[k]; //回溯
+		}
+	}
+	for (int i = 0;i < t.length;i++) {//输出next数组
+		std::cout << next[i];
+	}
+	std::cout << " ";
+}
+
+//kmp算法
+int kmpIndx(SqString s, SqString t) {
+	int next[MAXSIZE], i = 0, j = 0;
+	GetNext(t, next);
+	while (i < s.length && j < t.length) {
+		if (j == -1 || s.data[i] == t.data[j]) {
+			i++;
+			j++;
+		}
+		else {
+			j = next[j]; //主串的i不变，j向右滑动
+		}
+	}
+	if (j >= t.length) {
+		return i - t.length; //返回模式串在主串中的位置
+	}
+	else {
+		return -1; //返回不匹配
+	}
+}
+
+int main() {
+	SqString s;
+	std::cout << "请输入s.length:" << endl;
+	std::cin >> s.length;
+	std::cout << "请输入s.data:" << endl;
+	for (int i = 0;i < s.length;i++) {
+		std::cin >> s.data[i];
+	}
+	
+	SqString t;
+	std::cout << "请输入t.length:" << endl;
+	std::cin >> t.length;
+	std::cout << "请输入t.data:" << endl;
+	for (int i = 0;i < t.length;i++) {
+		std::cin >> t.data[i];
+	}
+	
+	std::cout<<"next数组和kmp返回值为:"<<kmpIndx(s, t)<<endl;
+}
+```

@@ -54,3 +54,33 @@ void Get_next(char* p, char next[]) {
 }//Get_next
 ```
 
+kmp算法：
+```
+//用kmp算法模式匹配
+//利用模式串的next函数，求模式串在主串中从第pos个字符开始的位置
+//若匹配成功，返回模式串在主串中的位置，否则返回-1
+int Index_KMP(char* s, char* p, int pos, int next[]) {
+	int i, j, slen, plen;
+	i = pos - 1;
+	j = -1;
+	slen = strlen(s);
+	plen = strlen(p);
+	while (i < slen && j < plen) {
+		if (i == -1 || s[i] == p[j]) {
+			++i;
+			++j;
+		}
+		else
+		{
+			j = next[j];
+		}
+	}//while
+	if (j >= plen) {
+		return i - plen; //返回当前子串位置
+	}
+	else
+	{
+		return -1;
+	}
+}//Index_KMP
+```

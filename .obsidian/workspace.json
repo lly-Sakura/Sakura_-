@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "32cb0328fba3809e",
+        "id": "4c4de6a7d74975d0",
         "type": "tabs",
         "children": [
           {
-            "id": "f985d87aa6f4f8c9",
+            "id": "a07f6f9959da5f51",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "数据结构/线性表/线性表_串的模式匹配.md",
+                "file": "数据结构/线性表/线性表_串的KMP算法.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "线性表_串的模式匹配"
+              "title": "线性表_串的KMP算法"
             }
           }
         ]
@@ -199,10 +199,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f985d87aa6f4f8c9",
+  "active": "a07f6f9959da5f51",
   "lastOpenFiles": [
-    "数据结构/线性表/线性表_串的KMP算法.md",
     "数据结构/线性表/线性表_串的模式匹配.md",
+    "数据结构/线性表/线性表_串的KMP算法.md",
     "数据结构/线性表/assets/Pasted image 20261209202616.png",
     "数据结构/线性表/线性结构_线性表_单链表.md",
     "数据结构/线性表/线性表_串_链式存储.md",

@@ -23,11 +23,12 @@ $$
 next函数的定义如下：
 $$
 next[j] = \begin{cases}
- & -1 & 当j=0时 \\ \\
- & max & {{k|0<k<j且p_{0}\dots p_{k-1} = {p_{j-k}}\dots{p_{j-1}}} }\\ \\
- & 0 & 其他情况
+-1 & \text{当 } j=0 \text{ 时} \\
+\max \{ k \mid 0<k<j \text{ 且 } p_{0}\dots p_{k-1} = p_{j-k}\dots p_{j-1} \} & \text{当此集合非空时} \\
+0 & \text{其他情况}
 \end{cases}
 $$
+
 
 
 ![](assets/7ec5e8ad244905e07959e45559329702.jpg)

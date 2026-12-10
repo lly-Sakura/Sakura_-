@@ -31,6 +31,9 @@ next[j] = \begin{cases}
 $$
 
 
+![](assets/7ec5e8ad244905e07959e45559329702.jpg)
+
+
 求模式串的next函数值并存入数组next
 
 ```

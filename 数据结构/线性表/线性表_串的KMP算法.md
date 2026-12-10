@@ -54,6 +54,9 @@ void GetNext(SqString t, int next[]) {
 	std::cout << " ";
 }
 
+
+```
+
 kmp算法：
 ```
 //用kmp算法模式匹配
@@ -85,8 +88,10 @@ int Index_KMP(char* s, char* p, int pos, int next[]) {
 }//Index_KMP
 ```
 
+
+
 完整代码演示：
-头文件：KMP_next.h
+KMP_next.h
 ```
 #ifndef _KMP_NEXT_H_
 #define _KMP_NEXT_H_
@@ -109,6 +114,7 @@ void Get_next(char* p, char next[]);
 
 #endif // !_KMP_NEXT_H_
 ```
+
 
 KMP_next.cpp
 ```

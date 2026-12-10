@@ -26,7 +26,7 @@ next函数的定义如下：
 $$
 next[j] = \begin{cases}
 -1 & \text{当 } j=0 \text{ 时} \\
-\max \left\{ k \mid 0<k<j \text{ 且 } p_0 \cdots p_{k-1} = p_{j-k} \cdots p_{j-1} \right\} & \text{ 当此集合非空 } \\
+\max \{ k \mid 0<k<j \text{ 且 } p_0 \cdots p_{k-1} = p_{j-k} \cdots p_{j-1} \} & \text{当此集合非空} \\
 0 & \text{其他情况}
 \end{cases}
 $$

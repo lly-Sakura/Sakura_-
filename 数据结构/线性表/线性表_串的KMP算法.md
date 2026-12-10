@@ -24,5 +24,33 @@ next函数的定义如下：
 
 $$
 next[j] = \begin{cases}
--1 当j=0shi
+ & -1 & 当j=0时 \\ \\
+ & max & {{k|0<k<j且p_{0}\dots p_{k-1} = {p_{j-k}}\dots{p_{j-1}}} }\\ \\
+ & 0 & 其他情况
+\end{cases}
 $$
+
+
+求模式串的next函数值并存入数组next
+
+```
+void Get_next(char* p, char next[]) {
+	int i, j, slen;
+	slen = strlen(p);
+	int i = 0;
+	next[0] = -1;
+	j = -1;
+	while (i < slen - 1) {
+		if (j == -1 || p[i] == p[j]) {
+			++i;
+			++j;
+			next[i] = j;
+		}
+		else
+		{
+			j = next[i]; //回溯
+		}
+	}//while
+}//Get_next
+```
+

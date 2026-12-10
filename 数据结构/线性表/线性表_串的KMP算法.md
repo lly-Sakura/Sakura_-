@@ -34,25 +34,25 @@ next函数的定义如下：
 求模式串的next函数值并存入数组next
 
 ```
-void Get_next(char* p, char next[]) {
-	int i, j, slen;
-	slen = strlen(p);
-	int i = 0;
-	next[0] = -1;
-	j = -1;
-	while (i < slen - 1) {
-		if (j == -1 || p[i] == p[j]) {
-			++i;
-			++j;
-			next[i] = j;
+void GetNext(SqString t, int next[]) {
+	int j = 0, k = -1; //j是后缀，k是前缀
+	next[0] = -1; //先给next[0]赋值-1
+	while (j < t.length - 1) {
+		if (k == -1 || t.data[j] == t.data[k]) {
+			j++; //后缀末尾后移
+			k++;//前缀长度加1
+			next[j] = k; //记录下这个新长度
 		}
 		else
 		{
-			j = next[i]; //回溯
+			k = next[k]; //回溯
 		}
-	}//while
-}//Get_next
-```
+	}
+	for (int i = 0;i < t.length;i++) { //输出next数组
+		std::cout << next[i];
+	}
+	std::cout << " ";
+}
 
 kmp算法：
 ```

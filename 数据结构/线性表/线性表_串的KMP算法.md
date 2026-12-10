@@ -23,7 +23,7 @@ $$
 
 next函数的定义如下：
 
-
+$$
 ```math
 next[j] = \begin{cases}
 -1 & \text{当 } j=0 \text{ 时} \\
@@ -31,6 +31,8 @@ next[j] = \begin{cases}
 0 & \text{其他情况}
 \end{cases}
 ```
+$$
+
 
 
 

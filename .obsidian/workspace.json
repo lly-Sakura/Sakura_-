@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 282.4930610656738,
-    "collapsed": true
+    "width": 282.4930610656738
   },
   "right": {
     "id": "7cef9071cee9c446",
@@ -199,7 +198,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a07f6f9959da5f51",
+  "active": "7726155120498031",
   "lastOpenFiles": [
     "数据结构/树结构/assets/e0d2299ab2d8f8af600191ee56321fe8.jpg",
     "数据结构/树结构/未命名.md",

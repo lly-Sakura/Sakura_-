@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 282.4930610656738,
+    "width": 200,
     "collapsed": true
   },
   "right": {
@@ -201,6 +201,9 @@
   },
   "active": "a07f6f9959da5f51",
   "lastOpenFiles": [
+    "数据结构/树结构/二叉树.md",
+    "数据结构/树结构/线索二叉树.md",
+    "LeetCode算法题目/2088.统计农场中肥沃金字塔的数量.md",
     "LeetCode算法题目/assets/b4dc1104394a063ae71d55fffd93fed2_720.jpg",
     "LeetCode算法题目/assets/Pasted image 20261214175926.png",
     "LeetCode算法题目/assets/Pasted image 20261214175908.png",
@@ -209,15 +212,11 @@
     "LeetCode算法题目/assets/Pasted image 20261214175654.png",
     "LeetCode算法题目/assets/Pasted image 20261214175640.png",
     "数据结构/树结构/最优二叉树（Optimal Binary Tree).md",
-    "LeetCode算法题目/2088.统计农场中肥沃金字塔的数量.md",
     "数据结构/树结构/assets/e0d2299ab2d8f8af600191ee56321fe8.jpg",
     "数据结构/树结构/未命名.md",
-    "数据结构/树结构/线索二叉树.md",
     "数据结构/树结构/assets/147abb3fa04be2b994fc9bebfcab6fba_720.jpg",
     "LeetCode算法题目/1844.将所有数字替换为字符串.md",
     "LeetCode算法题目/assets/Pasted image 20261213142843.png",
-    "LeetCode算法题目/assets/Pasted image 20261213142816.png",
-    "数据结构/树结构/二叉树.md",
     "数据结构/树结构/树.md",
     "数据结构/树结构/assets",
     "数据结构/树结构",

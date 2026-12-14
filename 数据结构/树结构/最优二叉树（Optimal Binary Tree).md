@@ -28,9 +28,9 @@ A到D：路径长度为3。
 $$
 \begin{aligned}
 WPL=\sum_{i=1}^n w_{i}l_{i}  \\
-w_{i} & \text{:第i个叶子结点的权值} \\
-l_{i} & \text{:第i个叶子结点到根结点的路径长度} \\
-n & \text{:叶子结点总数}
+w_{i} \text{:第i个叶子结点的权值} \\
+l_{i}  \text{:第i个叶子结点到根结点的路径长度} \\
+n \text{:叶子结点总数}
 \end{aligned}
 $$
 

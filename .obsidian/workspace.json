@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "4c4de6a7d74975d0",
+        "id": "bc886708883e2b86",
         "type": "tabs",
         "children": [
           {
-            "id": "a07f6f9959da5f51",
+            "id": "ad85a1afdd22e6d5",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "LeetCode算法题目/2088.统计农场中肥沃金字塔的数量.md",
+                "file": "数据结构/树结构/最优二叉树（Optimal Binary Tree).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2088.统计农场中肥沃金字塔的数量"
+              "title": "最优二叉树（Optimal Binary Tree)"
             }
           }
         ]
@@ -199,11 +199,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a07f6f9959da5f51",
+  "active": "ad85a1afdd22e6d5",
   "lastOpenFiles": [
+    "LeetCode算法题目/2088.统计农场中肥沃金字塔的数量.md",
     "数据结构/树结构/二叉树.md",
     "数据结构/树结构/线索二叉树.md",
-    "LeetCode算法题目/2088.统计农场中肥沃金字塔的数量.md",
     "LeetCode算法题目/assets/b4dc1104394a063ae71d55fffd93fed2_720.jpg",
     "LeetCode算法题目/assets/Pasted image 20261214175926.png",
     "LeetCode算法题目/assets/Pasted image 20261214175908.png",

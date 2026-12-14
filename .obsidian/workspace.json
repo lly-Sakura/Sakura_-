@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "数据结构/树结构/最优二叉树（Optimal Binary Tree).md",
+                "file": "LeetCode算法题目/2088.统计农场中肥沃金字塔的数量.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "最优二叉树（Optimal Binary Tree)"
+              "title": "2088.统计农场中肥沃金字塔的数量"
             }
           }
         ]
@@ -199,12 +199,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7726155120498031",
+  "active": "a07f6f9959da5f51",
   "lastOpenFiles": [
+    "数据结构/树结构/最优二叉树（Optimal Binary Tree).md",
+    "LeetCode算法题目/2088.统计农场中肥沃金字塔的数量.md",
     "数据结构/树结构/assets/e0d2299ab2d8f8af600191ee56321fe8.jpg",
     "数据结构/树结构/未命名.md",
     "数据结构/树结构/线索二叉树.md",
-    "数据结构/树结构/最优二叉树（Optimal Binary Tree).md",
     "数据结构/树结构/assets/147abb3fa04be2b994fc9bebfcab6fba_720.jpg",
     "LeetCode算法题目/1844.将所有数字替换为字符串.md",
     "LeetCode算法题目/assets/Pasted image 20261213142843.png",
@@ -217,7 +218,6 @@
     "数据结构/树结构/assets/Pasted image 20261212171205.png",
     "数据结构/树结构/树.md",
     "数据结构/树结构/assets/树_5.jpg",
-    "数据结构/树结构/assets/树_4.jpg",
     "数据结构/树结构/assets",
     "数据结构/树结构",
     "数据结构/线性表/线性表_串的KMP算法.md",

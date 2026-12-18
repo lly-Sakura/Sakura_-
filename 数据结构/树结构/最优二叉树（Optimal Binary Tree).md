@@ -108,6 +108,7 @@ void createHTree(HuffmanTree HT, char* c, int* w, int n) {
 	
 ```
 void select(node HT[], int n, int* s1, int* s2) {
+	//可以用INT_MAX实现
 	int min1 = 999999;
 	int min2 = 999999;
 
@@ -115,16 +116,20 @@ void select(node HT[], int n, int* s1, int* s2) {
 	*s2 = 0;
 	for (int i = 1;i <= n;i++) {
 		//只选择还没有双亲的结点
-		if (HT[i].parent == 0) {//当前结点还没有被合并到其他结点中(当前结点的双亲下标为0的结点），可以去参与下一次权值比较
+		if (HT[i].parent == 0) { //当前结点还没有被合并到其他结点中(当前结点的双亲下标为0的结点），可以去参与下一次权值比较
 			if (HT[i].weight < min1) { //比较权值
 				//原来的最小值变成第二小
 				min2 = min1;
 				*s2 = *s1;
+
+				//更新最小值
+				min1 = HT[i].weight; //将权值赋给min1
+				*s1 = i; //保存最小值的下标
 			}
-			else if (HT[i].weight < min2)
+			else if (HT[i].weight < min2) //与min2做比较
 			{
-				min2 = HT[i].weight;
-				*s2 = i;
+				min2 = HT[i].weight; //将权值赋给min2
+				*s2 = i; //保存下标p
 			}//if
 		}//if
 	}//for

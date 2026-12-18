@@ -98,8 +98,33 @@ void createHTree(HuffmanTree HT, char* c, int* w, int n) {
 
 核心：从数组中找出权值最小的两个双亲结点
 
-	循环扫描数组，找出两个父结点的下标，父结点的下标等于0且权值最小的下标结点。
+	循环扫描数组，找出两个父结点的下标，父结点的双亲下标等于0且权值最小的结点。
 	
+```
+void select(node HT[], int n, int* s1, int* s2) {
+	int min1 = 999999;
+	int min2 = 999999;
+
+	*s1 = 0;
+	*s2 = 0;
+	for (int i = 1;i <= n;i++) {
+		//只选择还没有双亲的结点
+		if (HT[i].parent == 0) {//当前结点还没有被合并到其他结点中(当前结点的双亲下标为0的结点），可以去参与下一次权值比较
+			if (HT[i].weight < min1) { //比较权值
+				//原来的最小值变成第二小
+				min2 = min1;
+				*s2 = *s1;
+			}
+			else if (HT[i].weight < min2)
+			{
+				min2 = HT[i].weight;
+				*s2 = i;
+			}//if
+		}//if
+	}//for
+}//select
+```
+
 
 
 

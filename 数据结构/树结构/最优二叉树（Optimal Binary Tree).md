@@ -52,6 +52,57 @@ $$
 
 ![](assets/5a4cf0ab7f31b990070c90af7465c9a1_720%201.jpg)
 
+构造最优二叉树代码：
+
+定义结构：
+```
+//构造最优二叉树
+//定义结构
+typedef struct node {
+	char ch; //结点表示的字符，对于非叶子结点，此数据域不可用。
+	int weight; //结点的权值
+	int parent; //结点的父结点的下标，为0时表示无父结点
+	int lichild, rchild;  //结点的左孩子、右孩子结点的下标，为0时表示无孩子结点
+}HuffmanTree[2*MAXLEAFNUM];
+typedef char* HuffmanCode[MAXLEAFNUM];
+```
+
+创建最优二叉树：
+```
+//创建最优二叉树
+void createHTree(HuffmanTree HT, char* c, int* w, int n) {
+	//数组c[0...n-1]和w[0..n-1]存放n个字符及其概率，构造哈夫曼树HT
+	int i, s1, s2;
+	if (n <= 1) return; //n小于等于1时，返回
+	for (i = 1;i <= n;i++) { //根据n个权值构造n棵只有根节点的二叉树
+		HT[i].ch = c[i - 1];
+		HT[i].weight = w[i - 1];
+		HT[i].parent = HT[i].lichild = HT[i].rchild = 0; //构造根结点，且无孩子
+	}
+	for (;i < 2 * n;++i) { //初始化
+		HT[i].parent = 0;
+		HT[i].lichild = 0;
+		HT[i].rchild = 0;
+	}
+	for (i = n + 1;i < 2 * n;i++) {
+		//从HT[1...n+1]中选择parent为0且weight（权值）最小的两棵树，其中序号为s1,s2
+		select(HT, i - 1, &s1, &s2);
+		HT[s1].parent = i;
+		HT[s2].parent = i;
+		HT[i].lichild = s1;
+		HT[i].rchild = s2;
+		HT[i].weight = HT[s1].weight + HT[s2].weight;
+	}//for
+}//createHTree
+```
+
+核心：从数组中找出权值最小的两个双亲结点
+
+	循环扫描数组，找出两个父结点的下标，父结点的下标等于0且权值最小的下标结点。
+	
+
+
+
 **哈夫曼树的重要性质：**
 	1.哈夫曼树只有叶子结点存储原始权值。
 	2.每次选择权值最小的两个结点合并。

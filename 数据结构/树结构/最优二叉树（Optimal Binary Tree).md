@@ -64,10 +64,34 @@ typedef struct node {
 	int parent; //结点的父结点的下标，为0时表示无父结点
 	int lichild, rchild;  //结点的左孩子、右孩子结点的下标，为0时表示无孩子结点
 }HuffmanTree[2*MAXLEAFNUM]; //HuffmanTree是一个结构体数组类型
-typedef char* HuffmanCode[MAXLEAFNUM]; //是一个字符指针数组
+typedef char* HuffmanCode[MAXLEAFNUM+1]; //是一个字符指针数组
 ```
 
+HuffmanTree一个结构体数组类型
 
+	如：HuffmanTree HT;
+	相当于创建了一个能够存储多个哈夫曼结点的数组
+
+数组长度是2 * MAXLEAFNUM :
+
+	哈夫曼树有一个性质：m=2n-1
+	n:叶子结点的数量
+	m：总结点的数量
+
+假设有4个叶子结点： m = 2 * 4 - 1 = 7
+
+数组的下标 ： 1，2，3，4，5，6，7
+
+前四个是叶子结点 ，后3个是合并产生的非叶子结点。
+
+HuffmanCode的作用：一个字符指针数组
+
+	如：HuffmanCode HC;
+	理解为：
+	HC[1] = "110";
+	HC[2] = "111";
+	HC[3] = "10";
+	HC[4] = "0";
 
 创建最优二叉树：
 ```

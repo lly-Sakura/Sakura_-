@@ -63,9 +63,11 @@ typedef struct node {
 	int weight; //结点的权值
 	int parent; //结点的父结点的下标，为0时表示无父结点
 	int lichild, rchild;  //结点的左孩子、右孩子结点的下标，为0时表示无孩子结点
-}HuffmanTree[2*MAXLEAFNUM];
-typedef char* HuffmanCode[MAXLEAFNUM];
+}HuffmanTree[2*MAXLEAFNUM]; //HuffmanTree是一个结构体数组类型
+typedef char* HuffmanCode[MAXLEAFNUM]; //是一个字符指针数组
 ```
+
+
 
 创建最优二叉树：
 ```

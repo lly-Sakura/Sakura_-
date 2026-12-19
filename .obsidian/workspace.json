@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "数据结构/树结构/最优二叉树（Optimal Binary Tree).md",
+                "file": "数据结构/树结构/树与森林.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "最优二叉树（Optimal Binary Tree)"
+              "title": "树与森林"
             }
           }
         ]
@@ -201,11 +201,11 @@
   },
   "active": "ad85a1afdd22e6d5",
   "lastOpenFiles": [
+    "数据结构/树结构/树.md",
+    "数据结构/树结构/树与森林.md",
+    "数据结构/树结构/最优二叉树（Optimal Binary Tree).md",
     "数据结构/树结构/assets/Pasted image 20261218232736.png",
     "数据结构/树结构/线索二叉树.md",
-    "数据结构/树结构/树.md",
-    "数据结构/树结构/最优二叉树（Optimal Binary Tree).md",
-    "数据结构/树结构/树与森林.md",
     "数据结构/图结构",
     "数据结构/树结构/assets/42f0af22f7c769ec64ef18caddcef9f8_720.jpg",
     "数据结构/树结构/assets/5a4cf0ab7f31b990070c90af7465c9a1_720 1.jpg",
@@ -218,7 +218,6 @@
     "LeetCode算法题目/assets/Pasted image 20261214175926.png",
     "LeetCode算法题目/assets/Pasted image 20261214175908.png",
     "LeetCode算法题目/assets/Pasted image 20261214175847.png",
-    "LeetCode算法题目/assets/Pasted image 20261214175659.png",
     "LeetCode算法题目/1844.将所有数字替换为字符串.md",
     "数据结构/树结构/assets",
     "数据结构/树结构",

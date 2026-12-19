@@ -220,7 +220,7 @@ void HuffmanCoding(HuffmanTree HT, HuffmanCode HC, int n) {
 }//HuffmanCoding
 ```
 
-
+根据上图的 b 叶子结点 ，逆向寻找的过程是 0.30 → 0.55 → 1.00(根结点) 结束 ，按照左分支0，右分支1，逆向寻找的编码临时得到10，正确输出的编码是01。
 
 
 利用哈夫曼树译码的过程：
@@ -233,10 +233,10 @@ void HuffmanCoding(HuffmanTree HT, HuffmanCode HC, int n) {
 void Decoding(HuffmanTree HT, int n,const char* buff) {
 	//利用具有n个叶子结点的二叉树（存储在数组HT中）进行译码，叶子的下标为1~n
 	//buff指向二进制位串编码序列
-	int root = 2 * n - 1; //根结点
+	int root = 2 * n - 1; //根结点 哈夫曼树总结点数
 	int p = root;
 	while (*buff) {
-		if ((*buff) == '0') {
+		if ((*buff) == '0') { //读取编码
 			p = HT[p].lichild; //进入左分支
 		}
 		else if((*buff)=='1')
@@ -253,7 +253,7 @@ void Decoding(HuffmanTree HT, int n,const char* buff) {
 			return;
 		}
 		if (HT[p].lichild == 0 && HT[p].rchild == 0) { //到达叶子结点
-			std::cout << HT[p].ch;
+			std::cout << HT[p].ch; //输出字符并返回根结点
 			p =root; //回到树根
 		} //if
 		buff++;
@@ -369,18 +369,19 @@ void HuffmanCoding(HuffmanTree HT, HuffmanCode HC, int n) {
 	for (i = 1;i <= n;i++) {
 		start = n - 1;
 		for (c = i, f = HT[i].parent;f != 0;c = f, f = HT[f].parent) {
-			if (HT[f].lichild == c) {
-				cd[--start] = '0';
+			if (HT[f].lichild == c) { //当前孩子是不是父结点的左孩子
+				cd[--start] = '0'; //是 设定左孩子为0
 			}
 			else
 			{
-				cd[--start] = '1';
+				cd[--start] = '1'; //不是，设定右孩子为1
 			}
 		}//for
+		//为当前叶子结点的编码申请空间 
 		HC[i] = (char*)malloc((n - start) * sizeof(char));
-		strcpy_s(HC[i],n-start, &cd[start]);
+		strcpy_s(HC[i],n-start, &cd[start]); //找到根结点，编码全部生成后，再申请内存并复制字符串
 	}//for
-	free(cd);
+	free(cd); //释放临时空间
 }//HuffmanCoding
 
 //用最优二叉树进行译码
@@ -388,10 +389,10 @@ void HuffmanCoding(HuffmanTree HT, HuffmanCode HC, int n) {
 void Decoding(HuffmanTree HT, int n,const char* buff) {
 	//利用具有n个叶子结点的二叉树（存储在数组HT中）进行译码，叶子的下标为1~n
 	//buff指向二进制位串编码序列
-	int root = 2 * n - 1; //根结点
+	int root = 2 * n - 1; //根结点 哈夫曼树总结点数
 	int p = root;
 	while (*buff) {
-		if ((*buff) == '0') {
+		if ((*buff) == '0') { //读取编码
 			p = HT[p].lichild; //进入左分支
 		}
 		else if((*buff)=='1')
@@ -408,7 +409,7 @@ void Decoding(HuffmanTree HT, int n,const char* buff) {
 			return;
 		}
 		if (HT[p].lichild == 0 && HT[p].rchild == 0) { //到达叶子结点
-			std::cout << HT[p].ch;
+			std::cout << HT[p].ch; //输出字符并返回根结点
 			p =root; //回到树根
 		} //if
 		buff++;

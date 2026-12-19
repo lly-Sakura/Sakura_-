@@ -190,6 +190,39 @@ void select(node HT[], int n, int* s1, int* s2) {
 
 例如：101110000100翻译出来是edaac。（按照上图的前缀编码二叉树序列来翻译）
 
+逆向寻炸叶子结点编码：
+```
+/根据给定的哈夫曼树，从每个叶子结点出发追溯到树根，逆向找出最优二叉树中叶子结点的编码
+void HuffmanCoding(HuffmanTree HT, HuffmanCode HC, int n) {
+	//n个叶子结点在哈夫曼树HT中的下标为1~n，第i(1<=i<=n)个叶子的编码存放HC[i]中
+	char* cd;
+	int i, start, c, f;
+	if (n <= 1) return;
+	cd = (char*)malloc(n * sizeof(char)); 
+	cd[n - 1] = '\0';
+
+	for (i = 1;i <= n;i++) {
+		start = n - 1;
+		for (c = i, f = HT[i].parent;f != 0;c = f, f = HT[f].parent) {
+			if (HT[f].lichild == c) { //当前孩子是不是父结点的左孩子
+				cd[--start] = '0'; //是 设定左孩子为0
+			}
+			else
+			{
+				cd[--start] = '1'; //不是，设定右孩子为1
+			}
+		}//for
+		//为当前叶子结点的编码申请空间
+		HC[i] = (char*)malloc((n - start) * sizeof(char));
+		strcpy_s(HC[i],n-start, &cd[start]); //找到根结点，编码全部生成后，再申请内存并复制字符串
+	}//for
+	free(cd); //释放临时空间
+}//HuffmanCoding
+```
+
+
+
+
 利用哈夫曼树译码的过程：
 
 	从根结点出发，按照二进制位串中的0和1确定是进入左分支还是右分支，当到达叶子结点时译出一个字符，若位串未结束，则回到根结点继续上述过程，直到位串结束。

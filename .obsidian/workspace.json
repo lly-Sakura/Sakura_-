@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "算法设计与分析/基本概念，算法分析基础.md",
+                "file": "数据结构/线性表/未命名.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "基本概念，算法分析基础"
+              "title": "未命名"
             }
           }
         ]
@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 289.7960395812988,
-    "collapsed": true
+    "width": 289.7960395812988
   },
   "right": {
     "id": "7cef9071cee9c446",
@@ -201,6 +200,9 @@
   },
   "active": "32f230c48f9905af",
   "lastOpenFiles": [
+    "数据结构/图结构/图的定义、存储结构与遍历.md",
+    "数据结构/线性表/未命名.md",
+    "算法设计与分析/基本概念，算法分析基础.md",
     "算法设计与分析/assets/常见递归式_8.jpg",
     "算法设计与分析/assets/常见递归式_7.jpg",
     "算法设计与分析/assets/常见递归式_6.jpg",
@@ -211,9 +213,7 @@
     "算法设计与分析/assets/常见递归式_1.jpg",
     "算法设计与分析/assets/常见递归式_0.jpg",
     "算法设计与分析/分治法.md",
-    "算法设计与分析/基本概念，算法分析基础.md",
     "算法设计与分析/assets/Pasted image 20261221215224.png",
-    "算法设计与分析/assets/Pasted image 20261221215203.png",
     "数据结构/线性表/线性表_串的模式匹配.md",
     "数据结构/树结构/树.md",
     "算法设计与分析/assets",
@@ -243,7 +243,6 @@
     "数据结构/线性表/线性表_循环链表.md",
     "数据结构/线性表",
     "LeetCode算法题目/3.无重复字符的最长子串.md",
-    "LeetCode算法题目/2.两数相加.md",
     "LeetCode算法题目/assets",
     "LeetCode算法题目",
     "数据结构/assets"

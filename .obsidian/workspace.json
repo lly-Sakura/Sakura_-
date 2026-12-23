@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "数据结构/线性表/未命名.md",
+                "file": "数据结构/线性表/线性表_矩阵 特殊矩阵、稀疏矩阵.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "未命名"
+              "title": "线性表_矩阵 特殊矩阵、稀疏矩阵"
             }
           }
         ]
@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 289.7960395812988
+    "width": 289.7960395812988,
+    "collapsed": true
   },
   "right": {
     "id": "7cef9071cee9c446",
@@ -201,7 +202,7 @@
   "active": "32f230c48f9905af",
   "lastOpenFiles": [
     "数据结构/图结构/图的定义、存储结构与遍历.md",
-    "数据结构/线性表/未命名.md",
+    "数据结构/线性表/线性表_矩阵 特殊矩阵、稀疏矩阵.md",
     "算法设计与分析/基本概念，算法分析基础.md",
     "算法设计与分析/assets/常见递归式_8.jpg",
     "算法设计与分析/assets/常见递归式_7.jpg",

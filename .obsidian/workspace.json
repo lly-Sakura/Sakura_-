@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "算法设计与分析/分治法.md",
+                "file": "算法设计与分析/基本概念，算法分析基础.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "分治法"
+              "title": "基本概念，算法分析基础"
             }
           }
         ]
@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 289.7960395812988
+    "width": 289.7960395812988,
+    "collapsed": true
   },
   "right": {
     "id": "7cef9071cee9c446",
@@ -200,8 +201,8 @@
   },
   "active": "32f230c48f9905af",
   "lastOpenFiles": [
-    "算法设计与分析/基本概念，算法分析基础.md",
     "算法设计与分析/分治法.md",
+    "算法设计与分析/基本概念，算法分析基础.md",
     "算法设计与分析/assets/Pasted image 20261221215224.png",
     "算法设计与分析/assets/Pasted image 20261221215203.png",
     "算法设计与分析/assets/fdb3e9a18fb42177c3be4c47f9307b3d_720.jpg",

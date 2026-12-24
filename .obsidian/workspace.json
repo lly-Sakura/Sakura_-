@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 289.7960395812988,
-    "collapsed": true
+    "width": 289.7960395812988
   },
   "right": {
     "id": "7cef9071cee9c446",
@@ -199,7 +198,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "32f230c48f9905af",
+  "active": "7726155120498031",
   "lastOpenFiles": [
     "LeetCode算法题目/assets/Pasted image 20261224230122.png",
     "LeetCode算法题目/assets/Pasted image 20261224225956.png",

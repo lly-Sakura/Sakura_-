@@ -15,7 +15,10 @@
               "state": {
                 "file": "数据结构/线性表/线性表_矩阵 特殊矩阵、稀疏矩阵.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "线性表_矩阵 特殊矩阵、稀疏矩阵"
@@ -83,8 +86,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 289.7960395812988,
-    "collapsed": true
+    "width": 289.7960395812988
   },
   "right": {
     "id": "7cef9071cee9c446",

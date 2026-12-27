@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "数据结构/线性表/线性表——广义表（理解）.md",
+                "file": "LeetCode算法题目/672.灯泡开关2.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "线性表——广义表（理解）"
+              "title": "672.灯泡开关2"
             }
           }
         ]
@@ -203,15 +203,18 @@
   },
   "active": "32f230c48f9905af",
   "lastOpenFiles": [
-    "数据结构/线性表/线性表_矩阵 特殊矩阵、稀疏矩阵.md",
+    "LeetCode算法题目/319灯泡开关.md",
+    "LeetCode算法题目/672.灯泡开关2.md",
+    "LeetCode算法题目/1844.将所有数字替换为字符串.md",
+    "LeetCode算法题目/2088.统计农场中肥沃金字塔的数量.md",
     "数据结构/线性表/线性表——广义表（理解）.md",
+    "数据结构/线性表/线性表_矩阵 特殊矩阵、稀疏矩阵.md",
     "数据结构/线性表/assets/Pasted image 20261226142702.png",
     "数据结构/线性表/assets/Pasted image 20261225155053.png",
     "数据结构/线性表/assets/Pasted image 20261225154819.png",
     "数据结构/线性表/assets/8a6a0f289bea0a976017a315b0b168b4_720.jpg",
     "数据结构/线性表/assets/39c669be982d2dc3146d0347468c4f6a_720.jpg",
     "数据结构/线性表/assets/4527a9ff7a3a6a09252dd581e1f1caf7.jpg",
-    "LeetCode算法题目/319灯泡开关.md",
     "LeetCode算法题目/assets/1443a9969aa87bf9a6c9ed4fdba53c4f_720.jpg",
     "LeetCode算法题目/assets/Pasted image 20261224230122.png",
     "LeetCode算法题目/assets/Pasted image 20261224225956.png",
@@ -229,8 +232,6 @@
     "数据结构/树结构/二叉树.md",
     "树[树](树.md)的基本概念，双亲，孩子，孩子兄弟表示法.md",
     "数据结构/图结构",
-    "LeetCode算法题目/2088.统计农场中肥沃金字塔的数量.md",
-    "LeetCode算法题目/1844.将所有数字替换为字符串.md",
     "数据结构/树结构/assets",
     "数据结构/树结构",
     "数据结构/线性表/线性表_串的KMP算法.md",
@@ -244,7 +245,6 @@
     "数据结构/线性表/线性结构_栈_顺序栈.md",
     "数据结构/线性表/线性结构_线性表_双向链表.md",
     "数据结构/线性表/线性结构_线性表_静态链表.md",
-    "数据结构/线性表/线性表_栈_链式存储.md",
     "数据结构/线性表",
     "LeetCode算法题目/assets",
     "LeetCode算法题目",

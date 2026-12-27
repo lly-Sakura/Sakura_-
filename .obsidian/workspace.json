@@ -86,7 +86,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 289.7960395812988
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "7cef9071cee9c446",
@@ -203,6 +204,8 @@
   },
   "active": "32f230c48f9905af",
   "lastOpenFiles": [
+    "LeetCode算法题目/assets/Pasted image 20261227200707.png",
+    "LeetCode算法题目/assets/Pasted image 20261227200630.png",
     "LeetCode算法题目/319灯泡开关.md",
     "LeetCode算法题目/672.灯泡开关2.md",
     "LeetCode算法题目/1844.将所有数字替换为字符串.md",
@@ -220,7 +223,6 @@
     "LeetCode算法题目/assets/Pasted image 20261224225956.png",
     "数据结构/图结构/图的定义、存储结构与遍历.md",
     "算法设计与分析/基本概念，算法分析基础.md",
-    "算法设计与分析/assets/常见递归式_8.jpg",
     "算法设计与分析/分治法.md",
     "数据结构/线性表/线性表_串的模式匹配.md",
     "数据结构/树结构/树.md",
@@ -244,7 +246,6 @@
     "数据结构/线性表/assets",
     "数据结构/线性表/线性结构_栈_顺序栈.md",
     "数据结构/线性表/线性结构_线性表_双向链表.md",
-    "数据结构/线性表/线性结构_线性表_静态链表.md",
     "数据结构/线性表",
     "LeetCode算法题目/assets",
     "LeetCode算法题目",
